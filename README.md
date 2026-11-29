@@ -17,3 +17,9 @@ A responsive web frontend connects to an application backend for request workflo
 ## My role
 
 As a full-stack developer at Biteye Group, I was responsible for design, implementation and coordination for Vision Mobile.
+
+## Screenshots
+
+<img src="assets/showcase/desktop.jpg" alt="Public Vision sign-in on desktop" width="720">
+
+<img src="assets/showcase/mobile.jpg" alt="Public Vision sign-in at a mobile width" width="250">
