@@ -13,9 +13,8 @@ Vision Mobile gives users of Biteye Group's Vision Workspace a responsive web in
 ## Screenshots
 
 <p align="center"><img src="assets/screens/dashboard-desktop.webp" width="88%" alt="Dashboard on desktop"></p>
-<p align="center">
-  <img src="assets/screens/requests-desktop.webp" width="49%" alt="Pending requests on desktop"> <img src="assets/screens/accept-desktop.webp" width="49%" alt="Accepting a request with a note">
-</p>
+<p align="center"><img src="assets/screens/requests-desktop.webp" width="88%" alt="Pending requests on desktop"></p>
+<p align="center"><img src="assets/screens/accept-desktop.webp" width="88%" alt="Accepting a request with a note"></p>
 <p align="center">
   <img src="assets/screens/login-mobile.webp" width="30%" alt="Sign-in page on mobile">
   <img src="assets/screens/dashboard-mobile.webp" width="30%" alt="Dashboard on mobile">
