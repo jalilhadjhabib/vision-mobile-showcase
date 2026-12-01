@@ -12,18 +12,18 @@ Vision Mobile gives users of Biteye Group's Vision Workspace a responsive web in
 
 ## Screenshots
 
-<p align="center"><img src="assets/screens/dashboard-desktop.webp" width="88%" alt="Dashboard on desktop"></p>
-<p align="center"><img src="assets/screens/requests-desktop.webp" width="88%" alt="Pending requests on desktop"></p>
-<p align="center"><img src="assets/screens/accept-desktop.webp" width="88%" alt="Accepting a request with a note"></p>
+<p align="center"><img src="assets/screens/vision-dashboard-desktop.webp" width="88%" alt="Dashboard on desktop"></p>
+<p align="center"><img src="assets/screens/vision-requests-desktop.webp" width="88%" alt="Pending requests on desktop"></p>
+<p align="center"><img src="assets/screens/vision-accept-desktop.webp" width="88%" alt="Accepting a request with a note"></p>
 <p align="center">
-  <img src="assets/screens/login-mobile.webp" width="30%" alt="Sign-in page on mobile">
-  <img src="assets/screens/dashboard-mobile.webp" width="30%" alt="Dashboard on mobile">
-  <img src="assets/screens/requests-mobile.webp" width="30%" alt="Pending requests on mobile">
+  <img src="assets/screens/vision-login-mobile.webp" width="30%" alt="Sign-in page on mobile">
+  <img src="assets/screens/vision-dashboard-mobile.webp" width="30%" alt="Dashboard on mobile">
+  <img src="assets/screens/vision-requests-mobile.webp" width="30%" alt="Pending requests on mobile">
 </p>
 <p align="center">
-  <img src="assets/screens/accept-mobile.webp" width="30%" alt="Accepting a request on mobile">
-  <img src="assets/screens/accepted-mobile.webp" width="30%" alt="Accepted request on mobile">
-  <img src="assets/screens/dashboard-dark-mobile.webp" width="30%" alt="Dashboard in dark mode">
+  <img src="assets/screens/vision-accept-mobile.webp" width="30%" alt="Accepting a request on mobile">
+  <img src="assets/screens/vision-accepted-mobile.webp" width="30%" alt="Accepted request on mobile">
+  <img src="assets/screens/vision-dashboard-dark-mobile.webp" width="30%" alt="Dashboard in dark mode">
 </p>
 
 <sub>Screenshots were taken from a local run with fictional demo data (invented company, clients, requests and users). The interface is in French.</sub>
