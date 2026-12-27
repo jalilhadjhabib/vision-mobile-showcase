@@ -2,7 +2,7 @@
 
 Vision Mobile gives users of Biteye Group's Vision Workspace a responsive web interface for handling requests across desktop and mobile.
 
-[Vision Mobile sign-in](https://vision-group-mobile.com/login) · [Biteye product overview](https://biteye-group.com/)
+[Open the landing page](https://vision-group-mobile.com/landing) · [Biteye product overview](https://biteye-group.com/)
 
 ## What it does
 
@@ -10,7 +10,21 @@ Vision Mobile gives users of Biteye Group's Vision Workspace a responsive web in
 - Receive notifications about request activity.
 - Access user and client management workflows from a responsive interface.
 
-## Screenshots
+## The landing page
+
+A public page presents the app on a real-time 3D phone. Visitors can grab a request and swipe it right to approve or left to refuse, then follow the phone through the request types and dark mode, and see the same workspace on a laptop.
+
+<p align="center"><img src="assets/screens/vision-landing-hero-desktop.webp" width="88%" alt="Landing page with a 3D phone and requests floating around it"></p>
+<p align="center"><img src="assets/screens/vision-landing-swipe-desktop.webp" width="88%" alt="Swiping a request to approve or refuse it"></p>
+<p align="center"><img src="assets/screens/vision-landing-requests-types-desktop.webp" width="88%" alt="The request types stacked above the phone"></p>
+<p align="center"><img src="assets/screens/vision-landing-dark-mode-desktop.webp" width="88%" alt="Day and night display"></p>
+<p align="center">
+  <img src="assets/screens/vision-landing-hero-mobile.webp" width="30%" alt="Landing page on a phone">
+  <img src="assets/screens/vision-landing-swipe-mobile.webp" width="30%" alt="Swiping a request on a phone">
+  <img src="assets/screens/vision-landing-dark-mode-mobile.webp" width="30%" alt="Dark mode on a phone">
+</p>
+
+## The app
 
 <p align="center"><img src="assets/screens/vision-dashboard-desktop.webp" width="88%" alt="Dashboard on desktop"></p>
 <p align="center"><img src="assets/screens/vision-requests-desktop.webp" width="88%" alt="Pending requests on desktop"></p>
@@ -30,7 +44,7 @@ Vision Mobile gives users of Biteye Group's Vision Workspace a responsive web in
 
 ## Architecture
 
-A responsive web frontend connects to an application backend for request workflows and data access. An API integration exchanges information with Vision Workspace.
+A responsive web frontend connects to an application backend for request workflows and data access. An API integration exchanges information with Vision Workspace. The landing page is built with three.js and GSAP, and respects the visitor's reduced-motion setting.
 
 ## My role
 
